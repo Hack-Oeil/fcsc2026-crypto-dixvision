@@ -1,4 +1,4 @@
-# FCSC 2025 dixvision
+# FCSC 2026 dixvision
 
 ![presentation/assets/images/dixvision.png](presentation/assets/images/dixvision.png)
 
